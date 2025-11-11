@@ -1,0 +1,29 @@
+{
+  "slug": "voice-agent-home-services",
+  "title": "Voice Agent cut missed calls by 63% for a home-services brand",
+  "heroMetrics": ["-63% missed calls", "+28% bookings", "2-week build"],
+  "client": { "industry": "Home services", "size": "20+ staff" },
+  "problem": "Inbound calls were missed after hours; reps manually logged summaries.",
+  "solution": [
+    "Twilio SIP + serverless IVR + live handoff to on-call",
+    "ASR + intent detection + calendar booking",
+    "CRM auto-logging with call summaries & tasks"
+  ],
+  "implementation": {
+    "stack": ["Twilio","ASR","LLM","Make","HubSpot/GHL"],
+    "steps": [
+      "Capture intents & outcomes",
+      "Design call flows and fail-safes",
+      "Implement booking + CRM updates",
+      "QA with real call recordings"
+    ]
+  },
+  "beforeAfter": [
+    {"metric":"Missed calls","before":"~38%","after":"~14%"},
+    {"metric":"Avg booking time","before":"3m+","after":"<1m"}
+  ],
+  "results": [
+    "Human-ready transcripts & follow-ups",
+    "24/7 coverage without extra headcount"
+  ]
+}
